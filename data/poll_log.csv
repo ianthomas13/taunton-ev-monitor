@@ -4197,3 +4197,5 @@ polled_at_utc,operator,ok,locations_total,locations_in_radius,evses,error
 2026-12-26T07:49:17Z,Clenergy EV,1,1411,0,0,
 2026-12-26T14:28:25Z,MFG EV Power,1,608,3,18,
 2026-12-26T14:28:25Z,Clenergy EV,1,1411,0,0,
+2026-12-26T18:59:34Z,MFG EV Power,1,608,3,18,
+2026-12-26T18:59:34Z,Clenergy EV,1,1411,0,0,
