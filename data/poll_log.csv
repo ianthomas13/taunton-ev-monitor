@@ -4205,3 +4205,5 @@ polled_at_utc,operator,ok,locations_total,locations_in_radius,evses,error
 2026-12-27T01:53:17Z,Clenergy EV,1,1411,0,0,
 2026-12-27T07:51:49Z,MFG EV Power,0,0,0,0,URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 2026-12-27T07:51:49Z,Clenergy EV,1,1411,0,0,
+2026-12-27T14:52:33Z,MFG EV Power,1,608,3,18,
+2026-12-27T14:52:33Z,Clenergy EV,1,1411,0,0,
